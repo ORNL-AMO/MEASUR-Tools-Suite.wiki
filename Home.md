@@ -8,6 +8,6 @@ Since these artifacts are published to npm, they can be grabbed in one of two wa
 
 Add the script to your .html page using unpkg
 
-Screenshot 2024-09-06 at 8 44 40 AM
+![image](https://github.com/user-attachments/assets/765c9dfa-2bb6-402f-af98-40cf3d0fd30c)
 
 npm install MEASUR-tools-suite The files will then be in your node_modules folder
